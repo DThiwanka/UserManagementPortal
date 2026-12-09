@@ -26,4 +26,8 @@ dist-ssr
 .netlify
 
 .env.*.local
-config.bat
+
+.env
+.env.local
+.env.production
+.env.development
